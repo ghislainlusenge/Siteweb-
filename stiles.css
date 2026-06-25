@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* PAGE */
+body{
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    padding: 30px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    border: 2px solid darkmagenta;
+    border-radius: 12px;
+
+    padding: 15px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: white;
+}
+
+/* LOGO */
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* MENU */
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    transition: 0,3s;
+}
+/* 👇 effet au survol */
+.menu a:hover{
+    color: #38bdf8;   /* bleu clair */
+}
+
+/* ICONES */
+.icons{
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0,3s;
+}
+/* 👇 effet au survol */
+.icons:hover{
+    color: #38bdf8;   /* bleu clair */
+}
+
+/* ===== HERO (centre) ===== */
+.hero{
+    height: 65vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p{
+    font-size: 18px;
+    color: red;
+}
+
+/* ===== BOUTON BAS ===== */
+.bottom{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.about-btn{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: magenta;
+    color: white;
+    font-size: 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    cursor: pointer;
+}
+
+.about-btn:hover{
+    opacity: 0.85;
+}

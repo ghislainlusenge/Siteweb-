@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f5f5f5;
+    padding: 30px;
+}
+
+/* Rectangle contenant toute la barre */
+.navbar{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: white;
+}
+
+/* Ghislain */
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Menu central */
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.menu a:hover{
+    color: #555;
+}
+
+/* Icônes à droite */
+.icons{
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+    cursor: pointer;
+}

@@ -1,0 +1,118 @@
+p{
+    font-family: Arial, sans-serif;
+    font-size: 2em;
+}
+h1{
+    font-family: 'Lobster', cursive;
+    font-size: 5em;
+    text-align: center;
+}
+.demo-border{
+    border: 2px solid #36696d;
+    border-radius: 10px 30px 0px 90px;
+
+}
+
+.banner{
+    padding: 100px 0;
+    background: url('image/image_banniere.jpeg');
+    background-size: cover;
+    background-position: center;
+    
+}
+.box{
+    background-color: #fff;
+    border-radius: 10px;
+    border: 3px solid black;
+    font-size: 2em;
+    text-align: center;
+    display: inline-block;
+    width: 600px;
+}
+@media screen and (max-width:1200px) {
+    p{
+        color: deeppink;
+    }
+}
+
+@media screen and(max-width: 960px) {
+    .box{
+        flex-direction: column;
+    }
+    img{
+        display: none;
+    }
+    P{
+    overflow: scroll;
+    }
+}
+.one{
+    height: 100px;
+}
+.two{
+    height: 200px;
+}
+.three{
+    height: 300px;
+}
+a{
+    background-color: #023e8a;
+    color: white;
+    display: block;
+    width: 300px;
+    height: 100px;
+}
+
+td{
+    border: 1px solid black;
+}
+table{
+    border-collapse: collapse;
+    background-color: red;
+    text-align: center;
+
+}
+input[type='submit']{
+    margin-top: 20px;
+    font-size: 1em;
+}
+input,
+textarea{
+    padding: 10px;
+    border: 1px solid black;
+    outline: none;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+fieldset{
+    background-color: #bac9ce;
+
+}
+legend{
+    background-color: white;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    width: 50%;
+}
+input{
+    padding: 10px;
+    border: 1px solid chartreuse;
+}
+p{
+    margin: 50px;
+    padding-top: 50px;
+    padding-bottom: 100px;
+    padding-left: 20px;
+    padding-right: 200px;
+
+}
+
+
+body{
+    background-color: #023e8a;
+    
+}

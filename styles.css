@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f5f5f5;
+    padding: 30px;
+}
+
+/* Rectangle contenant toute la barre */
+.navbar{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: white;
+}
+
+/* Ghislain */
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Menu central */
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.menu a:hover{
+    color: #555;
+}
+
+/* Icônes à droite */
+.icons{
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+    cursor: pointer;
+}
+.hero{
+    margin-top: 40px;
+}
+
+.about-btn{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.about-btn:hover{
+    opacity: 0.9;
+}
+.hero{
+    height: 70vh; /* centre verticalement */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1{
+    font-size: 40px;
+    font-weight: bold;
+}
+.hero{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-content p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
